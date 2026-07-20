@@ -173,11 +173,6 @@ These results apply to the documented 375-image held-out image-level test set. T
 
 `notebooks/Federated_CT_Complete_Ablation_Study_Kaggle.ipynb` evaluates seven configurations from the Layer-4 FedAvg baseline to the full reliability-aware method. The reported evidence showed that the learned scale gate recovered the performance lost by fixed feature averaging. Later components did not independently improve test accuracy in the documented run.
 
-## Paper and architecture
-
-- Paper PDF: [`paper/FedSURE_Net_Paper.pdf`](paper/FedSURE_Net_Paper.pdf)
-- LaTeX source: [`paper/main.tex`](paper/main.tex)
-- Editable architecture: [`architecture/FedSURE_Net_Architecture.drawio`](architecture/FedSURE_Net_Architecture.drawio)
 
 ## Reproducibility
 
